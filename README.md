@@ -16,17 +16,13 @@ Building a strong foundation in algorithms, genomic data parsing, and Python pro
 
 | Problem ID | Problem Name | Solution | Concepts Practiced |
 | :--- | :--- | :--- | :--- |
-| `INI1` | Installing Python | [Code](./python-village/INI1_installing_python.py) | Environment setup, `import this` |
-| `INI2` | Variables and Some Arithmetic | [Code](./python-village/INI2_variables_and_some_arithmetic.py) | Variables, basic math |
-| `INI3` | Strings and Lists | [Code](./python-village/INI3_strings_and_lists.py) | String slicing, indexing |
+
 
 ### Bioinformatics Stronghold
 
 | Problem ID | Problem Name | Solution | Biological Concept |
 | :--- | :--- | :--- | :--- |
-| `DNA` | Counting DNA Nucleotides | [Code](./bioinformatics-stronghold/DNA_counting_dna_nucleotides.py) | Nucleotide composition |
-| `RNA` | Transcribing DNA into RNA | [Code](./bioinformatics-stronghold/RNA_transcribing_dna_into_rna.py) | Transcription |
-| `REVC` | Complementing a Strand of DNA | [Code](./bioinformatics-stronghold/REVC_complementing_a_strand_of_dna.py) | Base pairing, reverse complement |
+
 
 ## 🛠️ Tools Used
 * **Language:** Python 3
